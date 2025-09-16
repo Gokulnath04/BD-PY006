@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Service Home</title>
+</head>
+<body>
+    <h2>{{ message }}</h2>
+    <p>Welcome, {{ username }}!</p>
+    <ul>
+        <li>Gender: {{ gender }}</li>
+        <li>Address: {{ address }}</li>
+        <li>Phone: {{ phone }}</li>
+    </ul>
+
+    
+    <form action="http://127.0.0.1:5000/logout" method="get">
+        <button type="submit">Logout</button>
+    </form>
+</body>
+</html>
