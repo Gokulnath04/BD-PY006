@@ -7,7 +7,6 @@ app.secret_key = "supersecret"
 
 SERVICE_URL = "http://127.0.0.1:5001"
 
-# ---- DB Check ----
 def check_user(username, password):
     try:
         conn = psycopg2.connect(
